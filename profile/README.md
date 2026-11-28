@@ -20,8 +20,6 @@
 <p>
   <a href="https://github.com/PhotonBrowser/photon">Source</a>
   ·
-  <a href="https://github.com/PhotonBrowser/photon-engine">Engine</a>
-  ·
   <a href="https://github.com/PhotonBrowser/photon/blob/main/CONTRIBUTING.md">Contribute</a>
 </p>
 
